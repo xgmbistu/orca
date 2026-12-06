@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "build": {
+    "command": "pnpm build",
+    "guide": "",
+    "verify": "pnpm typecheck",
+    "rollback": ""
+  },
+  "it": {
+    "command": "pnpm test:e2e",
+    "guide": "",
+    "success_criteria": "Playwright E2E suite exits 0 (all specs pass) under electron-headless; config tests/playwright.config.ts."
+  },
+  "readiness": "ready",
+  "gaps": []
+}
